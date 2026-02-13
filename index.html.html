@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Valentine?</title>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ffd6e7, #ffeef5);
+      padding: 15px;
+      box-sizing: border-box;
+    }
+
+    .card {
+      background: #f7f7f7;
+      padding: 30px 20px;
+      border-radius: 16px;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      width: 100%;
+      max-width: 380px;
+      position: relative;
+    }
+
+    h2 {
+      margin: 8px 0;
+      color: #333;
+      font-size: 20px;
+    }
+
+    p {
+      font-size: 14px;
+      color: #777;
+    }
+
+    .buttons {
+      margin-top: 25px;
+      position: relative;
+      height: 90px;
+    }
+
+    button {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 10px;
+      font-size: 15px;
+      cursor: pointer;
+      position: absolute;
+      transition: 0.3s ease;
+    }
+
+    .yes {
+      background: #ff4d7a;
+      color: white;
+      left: 20%;
+    }
+
+    .no {
+      background: #ddd;
+      color: #444;
+      right: 20%;
+    }
+
+    /* Small screen adjustments */
+    @media (max-width: 400px) {
+      h2 {
+        font-size: 18px;
+      }
+
+      p {
+        font-size: 13px;
+      }
+
+      button {
+        font-size: 14px;
+        padding: 8px 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h2>Hey Suba,</h2>
+    <h2>Will you be my Valentine? 💖💞</h2>
+    <p>Choose wisely. (Say Yes 🎀 or No 🥺)</p>
+
+    <div class="buttons">
+      <button class="yes" onclick="goYes()">YES</button>
+      <button class="no" id="noBtn">NO</button>
+    </div>
+  </div>
+
+  <script>
+    const noBtn = document.getElementById("noBtn");
+    const container = document.querySelector(".buttons");
+
+    noBtn.addEventListener("mouseover", moveButton);
+    noBtn.addEventListener("touchstart", moveButton);
+
+    function moveButton() {
+      const containerWidth = container.clientWidth - noBtn.clientWidth;
+      const containerHeight = container.clientHeight - noBtn.clientHeight;
+
+      const x = Math.random() * containerWidth;
+      const y = Math.random() * containerHeight;
+
+      noBtn.style.left = x + "px";
+      noBtn.style.top = y + "px";
+      noBtn.innerText = "Please No 🥺";
+    }
+
+    function goYes() {
+      window.location.href = "yes.html";
+    }
+  </script>
+
+</body>
+</html>

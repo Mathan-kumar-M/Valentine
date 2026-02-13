@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YAY!!!</title>
+
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ffd6e7, #fceef5);
+      overflow: hidden;
+      padding: 15px;
+      box-sizing: border-box;
+    }
+
+    .card {
+      background: #f5f5f5;
+      padding: 25px 20px;
+      border-radius: 18px;
+      text-align: center;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+      width: 100%;
+      max-width: 400px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 26px;
+    }
+
+    .subtitle {
+      font-size: 22px;
+      font-weight: 900;
+      margin: 8px 0 18px;
+      color: #000;
+    }
+
+    .image-box {
+      background: #fff;
+      border-radius: 14px;
+      padding: 12px;
+    }
+
+    .image-box img {
+      width: 100%;
+      max-width: 250px;
+      border-radius: 12px;
+      height: auto;
+    }
+
+    .love {
+      margin-top: 18px;
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    .love a {
+      color: #ff4d7a;
+      text-decoration: none;
+      transition: 0.3s ease;
+    }
+
+    .love a:hover {
+      color: #ff1a66;
+    }
+
+    .heart {
+      position: absolute;
+      font-size: 18px;
+      animation: fall 5s linear infinite;
+    }
+
+    @keyframes fall {
+      0% { transform: translateY(-10vh); opacity: 1; }
+      100% { transform: translateY(110vh); opacity: 0; }
+    }
+
+    /* Smaller screen adjustments */
+    @media (max-width: 400px) {
+      h1 { font-size: 22px; }
+      .subtitle { font-size: 18px; }
+      .love { font-size: 14px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Floating Hearts -->
+  <div class="heart" style="left:10%; animation-delay:0s;">💖</div>
+  <div class="heart" style="left:50%; animation-delay:1s;">💞</div>
+  <div class="heart" style="left:80%; animation-delay:2s;">💗</div>
+
+  <div class="card">
+    <h1>💖 YAY!!! 💖</h1>
+    <div class="subtitle">I knew it, dear ❤️</div>
+
+    <div class="image-box">
+      <!-- Replace with relative path like images/val.jpeg -->
+      <img src="./val.jpeg" alt="Cute Couple">
+    </div>
+
+    <div class="love">
+      <a href="text.html">Click here for a special message 💌</a>
+    </div>
+  </div>
+
+</body>
+</html>
